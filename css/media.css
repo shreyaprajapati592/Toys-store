@@ -1,0 +1,1314 @@
+@media screen and (max-width: 1920px) {}
+
+@media screen and (max-width: 1800px) {}
+
+@media screen and (max-width: 1700px) {
+
+    .hero-banner-right::before {
+        width: 90%;
+        height: 75%;
+    }
+
+    .footer-top::before {
+        right: -60px;
+
+    }
+}
+
+@media screen and (max-width: 1600px) {
+    .hero-banner-right::before {
+        left: 110px;
+    }
+
+    h2,
+    .title-h2 {
+        font-size: 3rem;
+    }
+
+    h3,
+    .title-h3 {
+        font-size: 2.9rem;
+    }
+
+    h1,
+    .title-h1 {
+        font-size: 4.7rem;
+    }
+
+    .new-arrivals-section {
+        padding: 200px 0px 180px 0px;
+    }
+
+    .hand-shake-img-1 {
+        top: 130px;
+    }
+
+    .footer-top::before {
+        right: -30px;
+    }
+
+    h5,
+    .title-h5 {
+        font-size: 1.44rem;
+    }
+
+    .footer-bottom::after {
+        top: -120px;
+        left: 326px;
+    }
+}
+
+@media screen and (max-width: 1440px) {
+
+    .hero-banner-section {
+        padding-bottom: 70px;
+    }
+
+    .about-us-section {
+        padding: 250px 0px 163px 0px;
+    }
+
+    .get-touch-main .heading-top::before {
+        width: 25%;
+    }
+
+    .new-arrivals-section {
+        padding: 190px 0px 160px 0px;
+    }
+
+    .popular-kids-setion,
+    .instagram-post-section {
+        padding: 160px 0px;
+    }
+
+    .get-touch-main {
+        gap: 100px;
+    }
+
+    h3,
+    .title-h3 {
+        font-size: 2.7rem;
+    }
+
+    .shop-toy-section {
+        padding: 150px 0px 146px 0px;
+    }
+
+
+    .hero-banner-right::before {
+        left: 100px;
+    }
+
+    h1,
+    .title-h1 {
+        font-size: 4.2rem;
+    }
+
+    h3,
+    .title-h3 {
+        font-size: 2.5rem;
+    }
+
+    .footer-bottom::after {
+        top: -110px;
+        left: 295px;
+    }
+
+    .hero-banner-section::before {
+        width: 17%;
+    }
+
+    .footer-top::before {
+        height: 27%;
+    }
+
+    .footer-btm-img {
+        left: 35%;
+    }
+
+    .footer-right {
+        gap: 90px
+    }
+
+    .footer-top {
+        gap: 130px;
+    }
+
+    .toys-discount:nth-child(2) .heading-top {
+        margin-right: -90px;
+    }
+
+    .toys-discount:nth-child(1) .heading-top {
+        margin-right: -130px;
+    }
+
+    h5,
+    .title-h5 {
+        font-size: 1.24rem;
+    }
+}
+
+@media screen and (max-width: 1300px) {
+    .footer-bottom::after {
+        top: -101px;
+        left: 265px;
+    }
+
+    h1,
+    .title-h1 {
+        font-size: 3.93rem;
+    }
+
+    h3,
+    .title-h3 {
+        font-size: 2.3rem;
+    }
+
+    h5,
+    .title-h5 {
+        font-size: 1.38rem;
+    }
+
+    .review span {
+        font-size: 0.84rem;
+    }
+
+
+    .footer-bottom {
+        padding: 32px 0px 50px 0px;
+    }
+
+    .small-p {
+        font-size: 0.93rem;
+    }
+
+    .footer-top {
+        gap: 120px;
+    }
+
+    .footer-right {
+        gap: 70px;
+    }
+
+    .footer-top::before {
+        height: 26%;
+    }
+
+    .toys-discount-top .heading-top {
+        padding: 30px 0px 30px 50px;
+    }
+
+    .toys-discount .heading-top {
+        padding: 49px 0px 49px 40px;
+    }
+
+    .header-img {
+        width: 11.55%;
+    }
+
+    .hero-banner-section::after {
+        width: 14%;
+        height: 30%;
+        left: 20px;
+    }
+
+    .toys-distount-top-right {
+        margin-top: -160px;
+    }
+
+    .about-us-main::before {
+        width: 12%;
+        height: 29%;
+    }
+}
+
+@media screen and (max-width: 1200px) {
+    .hero-banner-right::before {
+        left: 80px;
+        top: 100px;
+    }
+
+    h1,
+    .title-h1 {
+        font-size: 3.35rem;
+    }
+
+    h3,
+    .title-h3 {
+        font-size: 2.043rem;
+    }
+
+    .about-us-section {
+        padding: 230px 0px 160px 0px;
+    }
+
+    .about-us-main {
+        gap: 70px;
+    }
+
+    .toys-discount-top {
+        gap: 60px;
+    }
+
+    .toys-discount .heading-top {
+        padding: 40px 0px 40px 40px;
+    }
+
+    .btn {
+        padding: 12px 24px;
+        font-size: 1.1rem;
+        line-height: 140%;
+    }
+
+    .gap-thirty {
+        gap: 20px;
+    }
+
+    .heading-contain-top {
+        gap: 14px;
+    }
+
+    .toys-discount p {
+        line-height: 135%;
+    }
+
+    p {
+        font-size: 1.1rem;
+    }
+
+    .container {
+        padding: 0px 45px;
+    }
+
+    h4,
+    .title-h4 {
+        font-weight: 600;
+        font-size: 2rem;
+        line-height: 127%;
+    }
+
+    h2,
+    .title-h2 {
+        font-size: 2.59rem;
+        line-height: 100%;
+    }
+
+    .years-details span {
+        font-size: 1.8rem;
+
+    }
+
+    .get-touch-main .heading-top::before {
+        width: 27%;
+        top: -50%;
+        right: 50px;
+    }
+
+    .get-touch-main {
+        gap: 90px;
+    }
+
+    .get-touch-section {
+        padding: 160px 0px;
+    }
+
+    .toys-details {
+        gap: 26px;
+        width: calc((100% - (4 * 80px)) / 5);
+    }
+
+    .shop-toys-btm {
+        gap: 80px;
+    }
+
+    .about-us-section {
+        padding: 220px 0px 160px 0px;
+    }
+
+    .small-h5 {
+        font-size: 1.082rem;
+        line-height: 120%;
+    }
+
+    .footer-section {
+        padding-top: 190px;
+    }
+
+    .footer-main {
+        gap: 90px;
+    }
+
+    .footer-top {
+        gap: 76px;
+    }
+
+    .footer-right {
+        gap: 55px;
+    }
+
+    .footer-bottom::after {
+        top: -87px;
+        left: 226px;
+    }
+
+    .footer-details:nth-child(2) {
+        width: 30%;
+    }
+
+    .footer-top::before {
+        height: 23%;
+        bottom: -70px;
+        right: -10px;
+    }
+
+    .footer-bottom {
+        padding: 25px 0px 50px 0px;
+    }
+
+    .small-p {
+        font-size: 0.85rem;
+    }
+
+    .footer-btm-p {
+        width: 69%;
+    }
+
+    .shop-toy-section:after {
+        top: -60px;
+    }
+
+    .toys-distount-top-right {
+        margin-top: -140px;
+    }
+
+    .mobileicon {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        cursor: pointer;
+    }
+
+    .navbar-menu ul {
+        position: fixed;
+        bottom: 0;
+        right: 0;
+        flex-direction: column;
+        background: var(--white);
+        width: 100%;
+        height: 100vh;
+        padding: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 50px;
+        opacity: 0;
+        pointer-events: none;
+    }
+
+
+    .navbar-menu ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .navbar-menu ul.active {
+        opacity: 1;
+        pointer-events: auto;
+        display: flex;
+        overflow: auto;
+        flex-direction: column;
+        padding: 60px;
+    }
+
+
+    .mobileicon span {
+        display: block;
+        width: 25px;
+        height: 2px;
+        background-color: var(--purple);
+        border-radius: 2px;
+        transition: 0.3s ease;
+    }
+
+    .no-scroll .header-logo {
+        position: relative;
+        z-index: 9999;
+    }
+
+    .header-img {
+        width: 15.55%;
+        margin: 0px auto;
+    }
+
+    /* Hamburger animation */
+    .mobileicon.active span:nth-child(1) {
+        transform: rotate(45deg) translate(4px, 5px);
+    }
+
+    .mobileicon.active span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .mobileicon.active span:nth-child(3) {
+        transform: rotate(-45deg) translate(8px, -9px);
+    }
+
+    .hand-shake-img-1 {
+        top: 100px;
+        width: 8%;
+    }
+
+    .hand-shake-img-2 {
+        width: 9%;
+    }
+
+    .popular-kids-middle .toys-price-details {
+        width: calc((100% - (3 * 25px)) / 4);
+    }
+
+    .popular-kids-middle {
+        gap: 25px;
+    }
+
+    h5,
+    .title-h5 {
+        font-size: 1.093rem;
+    }
+}
+
+@media screen and (max-width: 1024px) {
+
+    h1,
+    .title-h1 {
+        font-size: 2.97rem;
+    }
+
+    .header-img {
+        width: 18%;
+    }
+
+    .gap-fourty {
+        gap: 30px;
+    }
+
+    .container {
+        padding: 0px 40px;
+    }
+
+    .hero-banner-right {
+        padding-top: 54%;
+    }
+
+    .hero-banner-right::before {
+        left: 70px;
+        height: 70%;
+        top: 110px;
+    }
+
+    .hero-banner-section::after {
+        height: 26%;
+    }
+
+    .hero-banner-section {
+        padding-bottom: 10px;
+    }
+
+    .hero-banner-section::before {
+        width: 19%;
+    }
+
+    .about-us-section {
+        padding: 190px 0px 140px 0px;
+    }
+
+    .about-us-main::before {
+        height: 27%;
+        right: 0;
+    }
+
+    p {
+        font-size: 1rem;
+    }
+
+    .toys-discount-top {
+        gap: 40px;
+    }
+
+    .toys-discount-top .heading-top {
+        padding: 30px 0px 30px 40px;
+    }
+
+    h3,
+    .title-h3 {
+        font-size: 1.915rem;
+    }
+
+    .toys-distount-top-right {
+        margin-top: -115px;
+    }
+
+    .toys-discount .heading-top {
+        padding: 40px 0px 40px 30px;
+    }
+
+    .toys-discount-img {
+        width: 65%;
+    }
+
+    .toys-discount:nth-child(2) .heading-top {
+        margin-right: -48px;
+    }
+
+    .toys-discount-img1 {
+        width: 50%;
+        padding-top: 60%;
+    }
+
+    .toys-discount:nth-child(1) .heading-top {
+        margin-right: -115px;
+    }
+
+    .btn {
+        padding: 10px 18px;
+        font-size: 1rem;
+        line-height: 130%;
+    }
+
+    .get-touch-main {
+        gap: 70px;
+    }
+
+    h2,
+    .title-h2 {
+        font-size: 2.27rem;
+    }
+
+    .get-touch-main .heading-top::before {
+        width: 22%;
+        top: -45%;
+        right: 40px;
+    }
+
+    .footer-section {
+        padding-top: 170px;
+    }
+
+    .footer-top {
+        gap: 60px;
+    }
+
+    .links a {
+        font-size: 1rem;
+        line-height: 150%;
+    }
+
+    .footer-right {
+        gap: 45px;
+    }
+
+    .footer-bottom {
+        padding: 20px 0px 45px 0px;
+    }
+
+    .footer-bottom::after {
+        top: -95px;
+        left: 182px;
+    }
+
+    .footer-btm-img {
+        left: 32%;
+        width: 40%;
+    }
+
+    .footer-top::before {
+        height: 22%;
+        right: 0px;
+    }
+
+    .popular-kids-middle .toys-price-details {
+        width: calc((100% - (3 * 25px)) / 3);
+    }
+
+    .popular-kids-middle {
+        gap: 37px;
+        justify-content: center;
+    }
+
+    .shop-toys-btm {
+        gap: 53px;
+        justify-content: center;
+    }
+
+    .toys-details {
+        gap: 26px;
+        width: calc((100% - (4 * 40px)) / 4);
+    }
+
+    .footer-btm-p {
+        width: 40%;
+    }
+}
+
+@media screen and (max-width: 900px) {
+    .shop-toys-btm {
+        gap: 40px;
+        justify-content: center;
+    }
+
+    .shop-toys-btm {
+        gap: 79px;
+    }
+
+    .toys-details {
+        gap: 26px;
+        width: calc((100% - (4 * 40px)) / 3);
+    }
+
+    h1,
+    .title-h1 {
+        font-size: 2.57rem;
+    }
+
+    .hero-banner-main {
+        padding: 30px 0px;
+    }
+
+    .hero-banner-right {
+        padding-top: 58%;
+    }
+
+    .header-img {
+        width: 23%;
+    }
+
+    .hero-banner-right::before {
+        left: 50px;
+        height: 70%;
+        top: 97px;
+        width: 94%;
+    }
+
+    .shop-toy-section {
+        padding: 80px 0px 110px 0px;
+    }
+
+    .shop-toy-section:after {
+        top: -50px;
+        background-size: contain;
+    }
+
+    .about-us-main {
+        gap: 70px;
+        flex-direction: column-reverse;
+    }
+
+    .about-us-left {
+        width: 70%;
+    }
+
+    .about-us-left-img::before {
+        left: 44%;
+    }
+
+    .toys-discount-btm.gap-thirty {
+        flex-direction: column;
+    }
+
+    .toys-discount:nth-child(1) {
+        align-items: center;
+    }
+
+    .toys-discount:nth-child(2) {
+        width: 100%;
+        gap: 20px;
+        align-items: center;
+    }
+
+    .toys-discount-img {
+        margin-top: 0;
+    }
+
+    .toys-discount-top .heading-top {
+        padding: 30px 0px 30px 30px;
+    }
+
+    .gap-fourty {
+        gap: 20px;
+    }
+
+    .new-arrivals-section {
+        padding: 160px 0px;
+    }
+
+    h3,
+    .title-h3 {
+        font-size: 1.645rem;
+    }
+
+    .toys-discount-top {
+        gap: 0px;
+    }
+
+    .toys-discount:nth-child(1) .heading-top {
+        margin-right: -75px;
+    }
+
+    .toys-discount:nth-child(2) .heading-top {
+        margin-right: -30px;
+    }
+
+    .toys-distount-top-right {
+        margin-top: -115px;
+        width: 64%;
+    }
+
+    .get-touch-main .heading-top::before {
+        width: 13%;
+        top: -35%;
+        right: 100px;
+    }
+
+    .get-touch-img {
+        width: 70%;
+        margin: 0px auto;
+    }
+
+    .get-touch-main {
+        gap: 40px;
+        flex-direction: column;
+    }
+
+    .footer-top {
+        gap: 50px;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .footer-left {
+        flex-direction: row;
+        gap: 79px;
+        width: 100%;
+    }
+
+    .footer-top::before {
+        height: 12%;
+        bottom: -60px;
+    }
+
+
+    .footer-btm-img {
+        left: 33%;
+        width: 37%;
+    }
+
+    .footer-main {
+        gap: 70px;
+    }
+
+    .footer-section {
+        padding-top: 150px;
+    }
+
+    .footer-bottom::after {
+        top: -75px;
+        left: 160px;
+        width: 15%;
+        height: 97%;
+    }
+
+    .copyright-p .small-p:first-child {
+        padding-right: 5px;
+    }
+
+    .footer-btm-p {
+        width: 35%;
+    }
+
+    .footer-logo {
+        width: 40%;
+    }
+
+    .copyright-p {
+        gap: 5px;
+    }
+
+    .footer-bottom {
+        padding: 15px 0px 30px 0px;
+    }
+
+    .container {
+        padding: 0px 35px;
+    }
+
+    .toys-price-details {
+        padding: 19px;
+    }
+
+    .popular-kids-setion,
+    .instagram-post-section {
+        padding: 140px 0px;
+    }
+
+    .about-us-section::before,
+    .about-us-section::after,
+    .get-touch-section::before,
+    .get-touch-section::after,
+    .footer-section::before {
+        height: 35%;
+    }
+
+    .toys-discount-section::after,
+    .toys-discount-section::before {
+        height: 19%;
+    }
+
+    h2,
+    .title-h2 {
+        font-size: 1.97rem;
+    }
+
+    .header-logo {
+        width: 13%;
+    }
+
+    .header-btm {
+        padding: 15px 0px;
+    }
+
+    .tab-btn {
+        font-size: 1rem;
+        padding: 10px 16px;
+    }
+
+    .pre-arrow,
+    .next-arrow {
+        padding: 18px 15px;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .hero-banner-right {
+        padding-top: 80%;
+        width: 80%;
+    }
+
+    .hero-banner-main {
+        flex-direction: column;
+    }
+
+    .about-us-main::before {
+        height: 13%;
+        right: 30px;
+        top: -45px;
+        width: 15%;
+    }
+
+    .toys-discount-top {
+        gap: 0px;
+        flex-direction: column;
+    }
+
+    .toys-discount-top {
+        gap: 0px;
+        flex-direction: column;
+    }
+
+    .toys-discount {
+        align-items: center;
+        flex-direction: column;
+    }
+
+    .header-img {
+        width: 31%;
+    }
+
+    .toys-discount:nth-child(1) .heading-top,
+    .toys-discount:nth-child(2) .heading-top {
+        margin-right: 0px;
+        padding: 30px 30px 0px 30px;
+    }
+
+
+    .toys-discount-img,
+    .toys-discount-img1 {
+        margin: 0px auto
+    }
+
+    .container {
+        padding: 0px 30px;
+    }
+
+    .footer-bottom::after {
+        top: -58px;
+        width: 15%;
+        height: 69%;
+        left: 122px;
+    }
+
+    .copyright-p {
+        gap: 5px;
+        flex-direction: column;
+    }
+
+    .footer-bottom {
+        padding: 15px 0px;
+    }
+
+    .copyright-p .small-p:first-child {
+        padding-right: 0;
+        border: none;
+    }
+
+    .footer-top::before {
+        height: 9%;
+        bottom: -55px;
+    }
+
+    .toys-details {
+        gap: 26px;
+        width: calc((100% - (4 * 40px)) / 3);
+    }
+
+    .about-us-left-img::before {
+        top: -15px;
+        width: 70px;
+        height: 60px;
+    }
+
+    .about-us-left-img::after {
+        right: -40px;
+        bottom: 40px;
+    }
+
+    .toys-distount-top-right {
+        margin-top: -115px;
+        width: 70%;
+    }
+
+    .hero-banner-right::before {
+        height: 80%;
+        top: 70px;
+        width: 94%;
+    }
+
+    .popular-kids-top {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .popular-kids-main {
+        gap: 40px;
+    }
+
+    .toys-price-details {
+        padding: 15px;
+    }
+
+    .popular-kids-middle .toys-price-details {
+        width: calc((100% - (2 * 20px)) / 3);
+    }
+
+    .popular-kids-middle {
+        gap: 20px;
+    }
+
+    h5,
+    .title-h5 {
+        font-size: 1.1rem;
+    }
+
+    h4,
+    .title-h4 {
+        font-size: 1.5rem;
+    }
+
+    .years-details span {
+        font-size: 1.7rem;
+    }
+
+    .popular-kids-setion,
+    .instagram-post-section {
+        padding: 120px 0px;
+    }
+
+    .footer-section {
+        padding-top: 120px;
+    }
+
+    .about-us-section {
+        padding: 150px 0px 140px 0px;
+    }
+
+    .mobileicon {
+        gap: 5px;
+        height: 18px;
+        width: 20px;
+        justify-content: center;
+    }
+
+    .mobileicon span {
+        width: 20px;
+    }
+
+    .footer-details:nth-child(2) {
+        width: 29%;
+    }
+
+    .footer-logo {
+        width: 50%;
+    }
+}
+
+@media screen and (max-width: 600px) {
+
+    h1,
+    .title-h1 {
+        font-size: 2.2rem;
+    }
+
+    .toys-distount-top-right,
+    .toys-discount-img,
+    .get-touch-img {
+        width: 100%;
+    }
+
+    .get-touch-main .heading-top::before {
+        width: 17%;
+        top: -40%;
+        right: 80px;
+    }
+
+    .toys-discount-img1 {
+        width: 100%;
+        padding-top: 100%;
+    }
+
+    .container {
+        padding: 0px 25px;
+    }
+
+    .toys-discount-section {
+        padding: 160px 0px;
+    }
+
+    .popular-kids-setion,
+    .instagram-post-section {
+        padding: 90px 0px;
+    }
+
+    .popular-kids-middle .toys-price-details {
+        width: calc((100% - (1 * 20px)) / 2);
+    }
+
+    .years-details span {
+        font-size: 1.5rem;
+    }
+
+    h4,
+    .title-h4 {
+        font-size: 1.5rem;
+    }
+
+    .footer-details:nth-child(2) {
+        width: 40%;
+    }
+
+    .footer-right {
+        gap: 20px;
+    }
+
+    .footer-main {
+        gap: 50px;
+    }
+
+    .pre-arrow,
+    .next-arrow {
+        padding: 15px 12px;
+    }
+
+    .social-icon a {
+        padding: 7px;
+        width: 30px;
+        height: 30px;
+    }
+
+    .footer-logo {
+        width: 100%;
+    }
+
+    .footer-left {
+        gap: 60px;
+    }
+
+    .header-btm {
+        padding: 10px 0px;
+    }
+
+    .header-logo {
+        width: 19%;
+    }
+
+    .hero-banner-right {
+        padding-top: 100%;
+        width: 100%;
+    }
+
+    .btn {
+        padding: 8px 10px;
+        font-size: 0.9rem;
+        line-height: 120%;
+    }
+
+    .header-top-contain,
+    select,
+    .tel-heading a {
+        font-size: 0.7rem;
+    }
+        .header-img {
+        width: 42%;
+    }
+    .search-icon a svg{
+        width: 18px;
+        height: 18px;
+    }
+}
+
+@media screen and (max-width: 479px) {
+
+    h1,
+    .title-h1 {
+        font-size: 2.1rem;
+    }
+
+    h2,
+    .title-h2 {
+        font-size: 1.7rem;
+    }
+
+    .shop-toys-btm {
+        gap: 50px;
+    }
+
+    .toys-details {
+        gap: 26px;
+        width: calc((100% - (4 * 25px)) / 3);
+    }
+
+    .about-us-main::before {
+        height: 10%;
+
+        width: 19%;
+    }
+
+    .about-us-left-img::after {
+        right: -10px;
+        bottom: 40px;
+    }
+
+    .about-us-left {
+        width: 100%;
+    }
+
+    .about-us-main {
+        gap: 50px;
+    }
+
+    h3,
+    .title-h3 {
+        font-size: 1.52rem;
+    }
+
+    .toys-distount-top-right {
+        margin-top: -60px;
+    }
+
+    .get-touch-main .heading-top::before {
+        width: 26%;
+        top: -40%;
+        right: 58px;
+        height: 34%;
+    }
+
+    .footer-logo {
+        margin: 0px auto;
+        width: 80%;
+    }
+
+    .footer-right {
+        gap: 30px;
+        flex-direction: column;
+    }
+
+    .footer-bottom::after {
+        top: -52px;
+        width: 21%;
+        height: 62%;
+        left: 56px;
+    }
+
+    .footer-top::before {
+        height: 4%;
+        width: 21%;
+        bottom: -40px;
+    }
+
+    .footer-left {
+        gap: 30px;
+        flex-direction: column;
+    }
+
+    .footer-details:nth-child(2) {
+        width: 100%;
+    }
+
+    h5,
+    .title-h5 {
+        font-size: 1rem;
+    }
+
+    .popular-kids-middle .toys-price-details {
+        width: calc((100% - (1 * 15px)) / 2);
+        padding: 10px;
+    }
+
+    .popular-kids-middle {
+        gap: 15px;
+    }
+
+    .toys-discount-section {
+        padding: 140px 0px;
+    }
+
+    .header-top-contain .small-p,
+    select,
+    .tel-heading a {
+        font-size: 0.6rem;
+    }
+
+    .header-top {
+        padding: 10px 0px;
+    }
+
+    .tel-heading a {
+        gap: 4px;
+    }
+
+    .tel-heading svg {
+        width: 15px;
+        height: 15px;
+    }
+
+    .mobileicon.active span:nth-child(1) {
+        transform: rotate(45deg) translate(1px, 3px);
+    }
+        .header-img {
+        width: 60%;
+    }
+       .search-icon a svg{
+        width: 15px;
+        height: 15px;
+    }
+}
+
+@media screen and (max-width: 374px) {}
